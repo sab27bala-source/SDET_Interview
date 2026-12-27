@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="180" viewBox="0 0 1200 180" role="img" aria-labelledby="title description">
+  <title id="title">SDET interview preparation guide</title>
+  <desc id="description">Blue and white banner for 572 questions across 26 company sets and five experience-based answers.</desc>
+  <rect width="1200" height="180" rx="18" fill="#123B68"/>
+  <rect width="12" height="180" rx="6" fill="#58A6FF"/>
+  <circle cx="1100" cy="90" r="108" fill="#FFFFFF" opacity="0.08"/>
+  <circle cx="1100" cy="90" r="78" fill="none" stroke="#FFFFFF" stroke-width="2" opacity="0.28"/>
+  <text x="56" y="76" fill="#FFFFFF" font-family="Segoe UI, Arial, sans-serif" font-size="31" font-weight="700">JAVA  |  SELENIUM  |  FRAMEWORK  |  API</text>
+  <text x="56" y="122" fill="#EAF3FF" font-family="Segoe UI, Arial, sans-serif" font-size="20">572 questions across 26 company sets  |  5 experience-based answers</text>
+  <path d="M56 145 H410" stroke="#58A6FF" stroke-width="4" stroke-linecap="round"/>
+</svg>
